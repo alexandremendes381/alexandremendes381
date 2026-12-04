@@ -40,15 +40,55 @@ Hoje, na **FCVC**, cuido da arquitetura, do desenvolvimento e do deploy dos prod
 ### Stack
 
 **Backend**<br>
-<img src="https://skillicons.dev/icons?i=python,fastapi,django,nodejs,postgres,redis,elasticsearch,mysql&theme=dark" alt="Python, FastAPI, Django, Node.js, PostgreSQL, Redis, Elasticsearch, MySQL">
+<img src="https://skillicons.dev/icons?i=python,fastapi,django,nodejs&theme=dark" alt="Python, FastAPI, Django, Node.js"><br>
+<img src="https://img.shields.io/badge/Python-0d1117?style=flat&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/FastAPI-0d1117?style=flat&logo=fastapi&logoColor=white" alt="FastAPI">
+<img src="https://img.shields.io/badge/Django%20REST%20Framework-0d1117?style=flat&logo=django&logoColor=white" alt="Django REST Framework">
+<img src="https://img.shields.io/badge/Node.js-0d1117?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js">
+<img src="https://img.shields.io/badge/Express-0d1117?style=flat&logo=express&logoColor=white" alt="Express">
+<img src="https://img.shields.io/badge/SQLAlchemy-0d1117?style=flat&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy">
+<img src="https://img.shields.io/badge/Celery-0d1117?style=flat&logo=celery&logoColor=white" alt="Celery">
+<img src="https://img.shields.io/badge/APIs%20REST-0d1117?style=flat" alt="APIs REST">
+
+**Banco de dados**<br>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis,elasticsearch&theme=dark" alt="PostgreSQL, MySQL, SQLite, Redis, Elasticsearch"><br>
+<img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/pgvector-0d1117?style=flat&logo=postgresql&logoColor=white" alt="pgvector">
+<img src="https://img.shields.io/badge/MySQL-0d1117?style=flat&logo=mysql&logoColor=white" alt="MySQL">
+<img src="https://img.shields.io/badge/SQLite-0d1117?style=flat&logo=sqlite&logoColor=white" alt="SQLite">
+<img src="https://img.shields.io/badge/Redis-0d1117?style=flat&logo=redis&logoColor=white" alt="Redis">
+<img src="https://img.shields.io/badge/Neo4j-0d1117?style=flat&logo=neo4j&logoColor=white" alt="Neo4j">
+<img src="https://img.shields.io/badge/Elasticsearch-0d1117?style=flat&logo=elasticsearch&logoColor=white" alt="Elasticsearch">
 
 **Frontend**<br>
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,vite&theme=dark" alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS, Vite">
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,vite&theme=dark" alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS, Vite"><br>
+<img src="https://img.shields.io/badge/React-0d1117?style=flat&logo=react&logoColor=white" alt="React">
+<img src="https://img.shields.io/badge/Next.js-0d1117?style=flat&logo=nextdotjs&logoColor=white" alt="Next.js">
+<img src="https://img.shields.io/badge/TypeScript-0d1117?style=flat&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat&logo=javascript&logoColor=white" alt="JavaScript">
+<img src="https://img.shields.io/badge/Tailwind%20CSS-0d1117?style=flat&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+<img src="https://img.shields.io/badge/Vite-0d1117?style=flat&logo=vite&logoColor=white" alt="Vite">
+<img src="https://img.shields.io/badge/TanStack%20Query-0d1117?style=flat&logo=reactquery&logoColor=white" alt="TanStack Query">
+<img src="https://img.shields.io/badge/Redux-0d1117?style=flat&logo=redux&logoColor=white" alt="Redux">
+<img src="https://img.shields.io/badge/Zustand-0d1117?style=flat" alt="Zustand">
 
 **Cloud e DevOps**<br>
-<img src="https://skillicons.dev/icons?i=aws,docker,githubactions,git,vercel,linux&theme=dark" alt="AWS, Docker, GitHub Actions, Git, Vercel, Linux">
+<img src="https://skillicons.dev/icons?i=aws,docker,githubactions,git,vercel,linux&theme=dark" alt="AWS, Docker, GitHub Actions, Git, Vercel, Linux"><br>
+<img src="https://img.shields.io/badge/AWS%20%28ECS%20Fargate%2C%20ECR%2C%20EC2%2C%20S3%2C%20CloudWatch%29-0d1117?style=flat" alt="AWS (ECS Fargate, ECR, EC2, S3, CloudWatch)">
+<img src="https://img.shields.io/badge/Docker-0d1117?style=flat&logo=docker&logoColor=white" alt="Docker">
+<img src="https://img.shields.io/badge/GitHub%20Actions-0d1117?style=flat&logo=githubactions&logoColor=white" alt="GitHub Actions">
+<img src="https://img.shields.io/badge/Git-0d1117?style=flat&logo=git&logoColor=white" alt="Git">
+<img src="https://img.shields.io/badge/Vercel-0d1117?style=flat&logo=vercel&logoColor=white" alt="Vercel">
+<img src="https://img.shields.io/badge/Railway-0d1117?style=flat&logo=railway&logoColor=white" alt="Railway">
+<img src="https://img.shields.io/badge/Linux-0d1117?style=flat&logo=linux&logoColor=white" alt="Linux">
 
-**IA generativa e dados**<br>
+**Ferramentas**<br>
+<img src="https://skillicons.dev/icons?i=vscode,pycharm&theme=dark" alt="VS Code, PyCharm"><br>
+<img src="https://img.shields.io/badge/DBeaver-0d1117?style=flat&logo=dbeaver&logoColor=white" alt="DBeaver">
+<img src="https://img.shields.io/badge/VS%20Code-0d1117?style=flat" alt="VS Code">
+<img src="https://img.shields.io/badge/PyCharm-0d1117?style=flat&logo=pycharm&logoColor=white" alt="PyCharm">
+
+**IA generativa**<br>
 <img src="https://img.shields.io/badge/LLMs-0d1117?style=flat" alt="LLMs">
 <img src="https://img.shields.io/badge/RAG-0d1117?style=flat" alt="RAG">
 <img src="https://img.shields.io/badge/LangChain-0d1117?style=flat&logo=langchain&logoColor=white" alt="LangChain">
@@ -57,8 +97,6 @@ Hoje, na **FCVC**, cuido da arquitetura, do desenvolvimento e do deploy dos prod
 <img src="https://img.shields.io/badge/OpenAI-0d1117?style=flat&logo=openai&logoColor=white" alt="OpenAI">
 <img src="https://img.shields.io/badge/Anthropic-0d1117?style=flat&logo=anthropic&logoColor=white" alt="Anthropic">
 <img src="https://img.shields.io/badge/Embeddings-0d1117?style=flat" alt="Embeddings">
-<img src="https://img.shields.io/badge/pgvector-0d1117?style=flat&logo=postgresql&logoColor=white" alt="pgvector">
-<img src="https://img.shields.io/badge/Neo4j-0d1117?style=flat&logo=neo4j&logoColor=white" alt="Neo4j">
 <img src="https://img.shields.io/badge/LangSmith-0d1117?style=flat" alt="LangSmith">
 <img src="https://img.shields.io/badge/OCR-0d1117?style=flat" alt="OCR">
 
