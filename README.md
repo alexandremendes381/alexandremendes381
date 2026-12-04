@@ -1,79 +1,90 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=00bfbf&height=120&section=header"/> 
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=00bfbf&size=30&center=true&vCenter=true&width=1000&lines=HELLO,+MY+NAME+is+Alexandre+da+Silva+Mendes;I'm+25+years+old;I+from+Brasilia,+DF;I+study+systems+development+at+python;Be+Welcome!+:%29)](https://git.io/typing-svg)
-
-<div align="center">  
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=alexandremendes381&show_icons=true&count_private=true&hide_border=true&title_color=00bfbf&icon_color=00bfbf&text_color=c9d1d9&bg_color=0d1117" alt="Alexandre da silva mendes github stats" /> 
-  <img width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexandremendes381&layout=compact&hide_border=true&title_color=00bfbf&text_color=00bfbf&bg_color=0d1117" />
-</div>
-
-![snake_1f40d](https://user-images.githubusercontent.com/107935113/183122784-1917a474-0592-4e94-9d7f-13d8c15c6cd9.png)![snake_1f40d](https://user-images.githubusercontent.com/107935113/183125200-6992fbfc-a4e9-4d42-9575-d49284616167.png)![snake_1f40d](https://user-images.githubusercontent.com/107935113/183125428-5ad117d8-de6b-4f55-9369-0bad3d2b5e9a.png)![snake_1f40d](https://user-images.githubusercontent.com/107935113/183125673-8b12ae05-4d49-46eb-b132-0456292ff04e.png)
-
-<div align="center">  
-<a href="https://wiki.python.org.br/TheZenOfPython" target="_blank"><img src="https://img.shields.io/badge/-ZEN OF PYTHON-%23E4405F?style=for-the-badge&logo=WEBSITE&logoColor=white"</a>
-</div>
-
-<div align="center">  
-<a href="https://www.linkedin.com/in/alexandre-mendes-8b8473240/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%23E4405F?style=for-the-badge&logo=WEBSITES&logoColor=white"</a>
-</div>
-
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=alexandremendes381&theme=dracula&row=2&no-bg=true&column=3&margin-w=15&margin-h=15" />
+  <img src="assets/capa.png" alt="Alexandre Mendes · Software Engineer Full Stack · Python & React + IA Generativa" width="100%">
 </p>
 
-### My courses: 
-![download](https://user-images.githubusercontent.com/107935113/188342628-9b35fc6f-bfff-4c03-9e3a-c70f9172717c.png)![200px-Seal_of_the_University_of_Michigan svg](https://user-images.githubusercontent.com/107935113/188342522-51235e78-d279-4917-965a-c4572cd0fbe0.png)![download](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRal-tUXeq4XxG2oX97dU7EQcN69PCjmNDB6-BuhQfAEo6VGKgfL6S0f_LB_gmez0Etfv8&usqp=CAU)
+<h1 align="center">Alexandre Mendes</h1>
 
+<p align="center">
+  <b>Software Engineer · Desenvolvedor Full Stack Python & React · IA Generativa</b><br>
+  Brasília, DF · Software Engineer na FCVC
+</p>
 
-Courses at the university of michigan 
-1 = Using Python to Access Web Data 
-2 = Python Functions, Files, and Dictionaries
-3 = Python Data Structures 
-4 = Python Classes and Inheritance
-5 = Python Basics
-6 = Programming for Everybody (Getting Started with Python)
-7 = Data Collection and Processing with Python
+<p align="center">
+  <a href="https://portfolio-linkedin-presentation.vercel.app/"><img src="https://img.shields.io/badge/Portfólio-0d1117?style=flat&logo=vercel&logoColor=white" alt="Portfólio"></a>
+  <a href="https://www.linkedin.com/in/alexandremendes-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:alexandremendes381@gmail.com"><img src="https://img.shields.io/badge/E--mail-2dd4bf?style=flat&logo=gmail&logoColor=0d1117" alt="E-mail"></a>
+</p>
 
-Courses at the IBM 
-1 = Exploratory Data Analysis for Machine Learning
-2 = Supervised Machine Learning Regression
+---
 
-Courses at the Fundaçao Bradesco
-1 = Html, Scss eJavaScrip
+### Sobre mim
 
-### Main skills:
-![GitHub](https://img.shields.io/badge/-GitHub-0D1117?style=for-the-badge&logo=github&labelColor=0D1117)&nbsp;
-![pycharm](https://img.shields.io/badge/-pycharm-0D1117?style=for-the-badge&logo=python&labelColor=0D1117)&nbsp;
-![Visual Studio](https://img.shields.io/badge/-Visual%20Studio-0D1117?style=for-the-badge&logo=visual-studio&logoColor=C8A2C8&labelColor=0D1117)&nbsp;
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-0D1117?style=for-the-badge&logo=visual-studio-code&logoColor=0D1117&labelColor=0D1117)&nbsp;
-![dbeaver](https://img.shields.io/badge/-DBeaver-0D1117?style=for-the-badge&logo=github&labelColor=0D1117)&nbsp;
+Desenvolvo produtos SaaS de ponta a ponta: APIs em **Python (FastAPI e Django)**, interfaces em **React e Next.js com TypeScript** e recursos de **IA generativa com LLMs e RAG**. São mais de 5 anos de experiência entre backend, frontend, integrações e infraestrutura em nuvem.
 
+Hoje, na **FCVC**, cuido da arquitetura, do desenvolvimento e do deploy dos produtos de recrutamento, empregabilidade e IA da empresa.
 
-### Tools:
-![python](https://img.shields.io/badge/-python-0D1117?style=for-the-badge&logo=python&labelColor=0D1117)&nbsp;
-![api](https://img.shields.io/badge/-api-0D1117?style=for-the-badge&logo=api&labelColor=0D1117)&nbsp;
-![django](https://img.shields.io/badge/-django-0D1117?style=for-the-badge&logo=api&labelColor=0D1117)&nbsp;
-![reactJs](https://img.shields.io/badge/-reactJs-0D1117?style=for-the-badge&logo=reactJs&labelColor=0D1117)&nbsp;
-![JavaScript](https://img.shields.io/badge/-JavaScript-0D1117?style=for-the-badge&logo=JavaScript&labelColor=0D1117)&nbsp;
-![MySQL](https://img.shields.io/badge/-mysql-0D1117?style=for-the-badge&logo=mysql&labelColor=0D1117)&nbsp;
-![Node.JS](https://img.shields.io/badge/-Node.JS-0D1117?style=for-the-badge&logo=node.js&labelColor=0D1117&textColor=0D1117)&nbsp;
-![selenium](https://img.shields.io/badge/-selenium-0D1117?style=for-the-badge&logo=mysql&labelColor=0D1117)&nbsp;
-![pyautogui](https://img.shields.io/badge/-pyautogui-0D1117?style=for-the-badge&logo=mysql&labelColor=0D1117)&nbsp;
-![sqligth](https://img.shields.io/badge/-sqligth-0D1117?style=for-the-badge&logo=mysql&labelColor=0D1117)&nbsp;
-![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=white)&nbsp;
-![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=white)&nbsp;
-![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=white)&nbsp;
+### O que eu construí
 
-<div align="center">
+| Produto | O que é | Stack principal |
+|---|---|---|
+| **[Partiu Vaga](https://www.partiuvaga.com.br/)** · FCVC | SaaS de empregabilidade com IA: coleta vagas em mais de 25 fontes, faz candidatura automática por extensões para Chrome e Firefox (Android) e faz matching semântico entre currículo e vaga. Pagamentos com Stripe e Mercado Pago. | FastAPI, PostgreSQL, Redis/ARQ, React, TypeScript, Playwright, Gemini, LangChain, Neo4j |
+| **HireMatch** · FCVC | Plataforma B2B para consultorias de recolocação: a IA busca vagas para cada assessorado e o painel de empresas organiza o trabalho dos consultores. | Next.js, TypeScript, FastAPI, PostgreSQL, IA generativa |
+| **DocPro** · FCVC | Importação e análise de XMLs fiscais e PDFs, com OCR, extração de dados com IA e exportação para Excel e PDF. | Next.js, FastAPI, OCR, Gemini, AG Grid |
+| **Headhunters Matching** · FCVC | *Em desenvolvimento.* Interpreta currículos com IA e calcula a compatibilidade com headhunters em 7 critérios ponderados. | FastAPI, PostgreSQL + pgvector, Celery, Next.js 15, React 19 |
+| **Assistente RAG** · FCVC | Perguntas e respostas sobre documentos (PDF, Excel, CSV) com RAG. | FastAPI, Elasticsearch, Gemini, LangSmith |
+| **[SimuladoPro](https://simuladopro.com.br/)** · ProDev Soluti | Plataforma de estudos com IA: simulados e flashcards gerados de PDFs, correção de redações e RAG. | Next.js, FastAPI, LangChain, LlamaIndex, OpenAI, Gemini, Anthropic |
+| **AdvicePlace** · AdviceHealth | O primeiro marketplace de OPME do Brasil. | Django REST Framework, React, Redux, Docker |
 
-  <div align="center">
-<br><p align="centre"><b>Visitors Count</b></p>  
-<p align="center"><img align="center" src="https://profile-counter.glitch.me/{alexandremendes381}/count.svg" /></p> 
-<br></div>
+<sub>O código desses produtos é privado, porque pertence às empresas. Os repositórios públicos deste perfil são projetos pessoais e de estudo.</sub>
 
-### Entre em Contato
+### Stack
 
-- Email: alexandremendes381@gmail.com
-- LinkedIn: https://www.linkedin.com/in/alexandre-mendes-8b8473240/
+**Backend**<br>
+<img src="https://skillicons.dev/icons?i=python,fastapi,django,nodejs,postgres,redis,elasticsearch,mysql&theme=dark" alt="Python, FastAPI, Django, Node.js, PostgreSQL, Redis, Elasticsearch, MySQL">
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=00bfbf&height=120&section=footer"/> ALEXANDRE MENDES
+**Frontend**<br>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,vite&theme=dark" alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS, Vite">
+
+**Cloud e DevOps**<br>
+<img src="https://skillicons.dev/icons?i=aws,docker,githubactions,git,vercel,linux&theme=dark" alt="AWS, Docker, GitHub Actions, Git, Vercel, Linux">
+
+**IA generativa e dados**<br>
+<img src="https://img.shields.io/badge/LLMs-0d1117?style=flat" alt="LLMs">
+<img src="https://img.shields.io/badge/RAG-0d1117?style=flat" alt="RAG">
+<img src="https://img.shields.io/badge/LangChain-0d1117?style=flat&logo=langchain&logoColor=white" alt="LangChain">
+<img src="https://img.shields.io/badge/LlamaIndex-0d1117?style=flat" alt="LlamaIndex">
+<img src="https://img.shields.io/badge/Gemini-0d1117?style=flat&logo=googlegemini&logoColor=white" alt="Gemini">
+<img src="https://img.shields.io/badge/OpenAI-0d1117?style=flat&logo=openai&logoColor=white" alt="OpenAI">
+<img src="https://img.shields.io/badge/Anthropic-0d1117?style=flat&logo=anthropic&logoColor=white" alt="Anthropic">
+<img src="https://img.shields.io/badge/Embeddings-0d1117?style=flat" alt="Embeddings">
+<img src="https://img.shields.io/badge/pgvector-0d1117?style=flat&logo=postgresql&logoColor=white" alt="pgvector">
+<img src="https://img.shields.io/badge/Neo4j-0d1117?style=flat&logo=neo4j&logoColor=white" alt="Neo4j">
+<img src="https://img.shields.io/badge/LangSmith-0d1117?style=flat" alt="LangSmith">
+<img src="https://img.shields.io/badge/OCR-0d1117?style=flat" alt="OCR">
+
+**Integrações e automação**<br>
+<img src="https://img.shields.io/badge/Stripe-0d1117?style=flat&logo=stripe&logoColor=white" alt="Stripe">
+<img src="https://img.shields.io/badge/Mercado%20Pago-0d1117?style=flat&logo=mercadopago&logoColor=white" alt="Mercado Pago">
+<img src="https://img.shields.io/badge/Twilio-0d1117?style=flat&logo=twilio&logoColor=white" alt="Twilio">
+<img src="https://img.shields.io/badge/Socket.IO-0d1117?style=flat&logo=socketdotio&logoColor=white" alt="Socket.IO">
+<img src="https://img.shields.io/badge/Playwright-0d1117?style=flat" alt="Playwright">
+<img src="https://img.shields.io/badge/Extensões%20Chrome%20e%20Firefox-0d1117?style=flat&logo=googlechrome&logoColor=white" alt="Extensões Chrome e Firefox">
+<img src="https://img.shields.io/badge/OpenTelemetry-0d1117?style=flat&logo=opentelemetry&logoColor=white" alt="OpenTelemetry">
+
+### Experiência
+
+- **FCVC** · Software Engineer, Full Stack & AI Engineering · set/2025 – atual
+- **ProDev Soluti** · Fullstack Developer AI/ML · jan/2025 – set/2025
+- **AdviceHealth** · Desenvolvedor Full Stack · set/2022 – mai/2025
+- **VALEC** · Estágio em desenvolvimento web · mai/2021 – set/2022
+
+### Cursos
+
+Python e Machine Learning (University of Michigan e IBM, pela Coursera), TypeScript, React Query e AWS Lightsail (Alura), entre outros. A lista completa com os certificados está no [portfólio](https://portfolio-linkedin-presentation.vercel.app/).
+
+---
+
+<p align="center">
+  Aberto a oportunidades como Desenvolvedor Full Stack, Backend (Python) ou Frontend (React):<br>
+  presencial ou híbrido em Brasília e remoto para todo o Brasil.
+</p>
